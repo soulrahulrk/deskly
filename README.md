@@ -1,5 +1,9 @@
 # Deskly
 
+**[Open the live app · Manage a ticket queue](https://rahul-live-tools.vercel.app/deskly/)**
+
+Create, edit, filter and export personal tickets. Supabase isolates each browser and checks revisions. Team roles and the full event log below belong to the original build. [Standalone Python backend](live_backend/) · [API contract](https://github.com/soulrahulrk/rahul-live-tools/blob/main/API.md) · [Tests](https://github.com/soulrahulrk/rahul-live-tools/tree/main/tests)
+
 > A fast, keyboard-first helpdesk for lean support teams — real analytics, role-based access, and a ticket queue that never feels like it's fighting you.
 
 ![Deskly dashboard](docs/screenshots/dashboard.png)
