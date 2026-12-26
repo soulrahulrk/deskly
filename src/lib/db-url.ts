@@ -20,8 +20,9 @@ export function resolveLibsqlConnection(
   authToken?: string,
 ): LibsqlConnection {
   if (rawUrl.startsWith("file:")) {
-    const rel = rawUrl.slice("file:".length).replace(/^\.?\//, "");
-    const abs = path.resolve(process.cwd(), "prisma", rel).replace(/\\/g, "/");
+    // path.resolve preserves absolute test paths and anchors relative files in prisma/.
+    const file = rawUrl.slice("file:".length);
+    const abs = path.resolve(process.cwd(), "prisma", file).replace(/\\/g, "/");
     return { url: `file:${abs}` };
   }
   return { url: rawUrl, authToken: authToken || undefined };
