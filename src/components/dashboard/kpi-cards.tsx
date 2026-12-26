@@ -12,7 +12,7 @@ interface KPICardsProps {
 
 export function KPICards({ data, periodLabel = "30d" }: KPICardsProps) {
   return (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    <div className="desk-metrics grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
       <div className="rounded-xl border bg-card p-5">
         <div className="flex items-center gap-2">
           <Inbox className="size-4 text-muted-foreground" />

@@ -92,7 +92,7 @@ export default async function LandingPage() {
       <JsonLd data={SOFTWARE_APPLICATION_JSON_LD} />
 
       {/* Hero */}
-      <section className="mx-auto max-w-6xl px-4 pb-16 pt-16 text-center sm:px-6 sm:pt-24">
+      <section className="desk-landing mx-auto max-w-6xl px-4 pb-16 pt-16 text-center sm:px-6 sm:pt-24">
         <span className="inline-flex items-center rounded-full border bg-muted px-3 py-1 text-xs font-medium text-muted-foreground">
           Open source · MIT licensed
         </span>

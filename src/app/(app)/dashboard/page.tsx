@@ -30,8 +30,9 @@ export default async function DashboardPage() {
 
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-semibold tracking-tight">Dashboard</h1>
+      <div className="desk-header">
+        <span>Support workspace</span>
+        <h1 className="text-3xl font-semibold tracking-tight">Dashboard</h1>
         <p className="text-sm text-muted-foreground">
           Overview of your support workspace over the last 30 days.
         </p>
