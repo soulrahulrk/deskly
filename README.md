@@ -7,7 +7,7 @@
 [![CI](https://github.com/soulrahulrk/deskly/actions/workflows/ci.yml/badge.svg)](https://github.com/soulrahulrk/deskly/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-**Live demo →** _add your deployed URL here after deploying (see [docs/deployment.md](docs/deployment.md))_
+**[Try the ticket queue ↗](https://portfoliork-gamma.vercel.app/demos/deskly.html)** · Interactive browser demo with sample tickets and session-only changes. [Full deployment guide](docs/deployment.md)
 
 Built for the Digital Heroes Full Stack Developer Trial.
 
