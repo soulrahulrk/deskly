@@ -135,3 +135,11 @@ Deploys to Vercel in a few minutes, with a Turso database for persistence. Full 
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Interactive browser demo
+
+[Open Deskly ticket queue](https://portfoliork-gamma.vercel.app/demos/deskly.html)
+
+Work through three sample support tickets. Change a status or priority and inspect the activity history. This browser sandbox mirrors the ticket workflow using fictional records and temporary state.
+
+Open [the standalone HTML file](browser-demo/index.html) locally to try it offline. It runs entirely in the browser without a server, account or API key.
